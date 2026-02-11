@@ -1,0 +1,6 @@
+git+https://github.com/NVIDIA/apex.git
+hydra-core
+cupy-cuda12x
+numba
+requests
+"cuml-cu12>=25.2.0"
